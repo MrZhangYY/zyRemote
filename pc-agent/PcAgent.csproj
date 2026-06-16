@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>Assets\zy-icon.ico</ApplicationIcon>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="Assets\zy-logo.png" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" TargetPath="zy-logo.png" />
+    <Content Include="Assets\zy-icon.ico" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" TargetPath="zy-icon.ico" />
+    <Content Include="Assets\zy-icon.png" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" TargetPath="zy-icon.png" />
+  </ItemGroup>
+
+</Project>

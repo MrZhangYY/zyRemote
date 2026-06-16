@@ -1,0 +1,37 @@
+# Build output
+**/bin/
+**/obj/
+android-app/build/
+android-app/app/build/
+installer/**/bin/
+installer/**/obj/
+pc-agent/bin/
+pc-agent/obj/
+
+# Local delivery artifacts
+dist/*.apk
+dist/*.exe
+dist/*.zip
+dist/installer/
+dist/pc-agent/
+!dist/README.md
+!dist/新手使用说明.md
+
+# IDE and local files
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.tmp
+*.log
+
+# Local Android/Java build files
+.gradle/
+local.properties
+*.jks
+*.p12
+
+# OS files
+Thumbs.db
+Desktop.ini
